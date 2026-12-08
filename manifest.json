@@ -1,0 +1,16 @@
+{
+  "provider_type": "openstack-barbican",
+  "access_provider_type": "openstack-barbican",
+  "capability": "deploy",
+  "category": "other",
+  "display_name_key": "plugin.openstack-barbican.name",
+  "description": "Store a PKCS#12 certificate bundle as a Barbican secret.",
+  "icon": "logo.png",
+  "binary": "openstack-barbican.exe",
+  "usages": [
+    "hosting"
+  ],
+  "priority": 100,
+  "protocol_version": 4,
+  "version": "0.1.0"
+}
