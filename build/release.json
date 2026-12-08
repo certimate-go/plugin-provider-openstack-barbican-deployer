@@ -1,0 +1,66 @@
+{
+  "provider_type": "openstack-barbican",
+  "repository": "certimate-go/plugin-provider-openstack-barbican-deployer",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "3174857c09ac19bd964953809f0b8d7fe62bd23f",
+  "build_run_id": "48040055605",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5990905,
+      "sha256": "5c35a15e0fc917cb7d17b30dbb52bfd9dbbb65df1bd622eed06101c03418b85d"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5635734,
+      "sha256": "c6aeb86d46e509c87b4a499fd678d22b2a7b450953ff23a8d81e47c8d8641bc9"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5964256,
+      "sha256": "460a76d31afff5ec22e82eb9328f551cc2e87ca48fd6125a3ae6e1461216d679"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5642752,
+      "sha256": "324582ddd63af8979cebaa0fe430dd6047b85b6f09af722764de006e849c541c"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5407711,
+      "sha256": "dc531d766bf5bd5a3578f9aad762badbfcd1b4d1874324c8c7da7aa251548a66"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5748970,
+      "sha256": "10f171431347f71ea74041718b1642c934f1a9e3799a901cde20f5393cc8f6f8"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6132025,
+      "sha256": "42c9b1ed16ea39134e587790934f15e57bbc1d59b67aeb3f53413befc70ba067"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5481180,
+      "sha256": "90a1e4771765a15b20a2472801d27f5e6792efa614356e539f28ea35978bd216"
+    }
+  ]
+}
