@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "openstack-barbican",
+  "category": "deploy",
+  "schema": {
+    "columns": [
+      {
+        "name": "secretName",
+        "valueType": "text",
+        "labelKey": "plugin.openstack-barbican.deploy.secretName.label"
+      },
+      {
+        "name": "deleteOldSecrets",
+        "valueType": "switch",
+        "default": false,
+        "labelKey": "plugin.openstack-barbican.deploy.deleteOldSecrets.label"
+      }
+    ]
+  }
+}

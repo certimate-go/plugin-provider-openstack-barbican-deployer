@@ -1,0 +1,271 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "openstack-barbican",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "authUrl",
+        "valueType": "text",
+        "inputType": "url",
+        "required": true,
+        "labelKey": "plugin.openstack-barbican.access.authUrl.label"
+      },
+      {
+        "name": "authentication",
+        "valueType": "select",
+        "default": "applicationCredential",
+        "options": [
+          {
+            "value": "applicationCredential",
+            "labelKey": "plugin.openstack-barbican.access.authentication.applicationCredential"
+          },
+          {
+            "value": "password",
+            "labelKey": "plugin.openstack-barbican.access.authentication.password"
+          }
+        ],
+        "labelKey": "plugin.openstack-barbican.access.authentication.label"
+      },
+      {
+        "name": "applicationCredentialId",
+        "valueType": "text",
+        "labelKey": "plugin.openstack-barbican.access.applicationCredentialId.label",
+        "visibleWhen": [
+          {
+            "field": "authentication",
+            "op": "eq",
+            "values": [
+              "applicationCredential"
+            ]
+          }
+        ],
+        "dependencies": [
+          "authentication"
+        ],
+        "requiredWhen": [
+          {
+            "field": "authentication",
+            "op": "eq",
+            "values": [
+              "applicationCredential"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "applicationCredentialSecret",
+        "valueType": "secret",
+        "secret": true,
+        "labelKey": "plugin.openstack-barbican.access.applicationCredentialSecret.label",
+        "visibleWhen": [
+          {
+            "field": "authentication",
+            "op": "eq",
+            "values": [
+              "applicationCredential"
+            ]
+          }
+        ],
+        "dependencies": [
+          "authentication"
+        ],
+        "requiredWhen": [
+          {
+            "field": "authentication",
+            "op": "eq",
+            "values": [
+              "applicationCredential"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.openstack-barbican.access.username.label",
+        "visibleWhen": [
+          {
+            "field": "authentication",
+            "op": "eq",
+            "values": [
+              "password"
+            ]
+          }
+        ],
+        "dependencies": [
+          "authentication"
+        ],
+        "requiredWhen": [
+          {
+            "field": "authentication",
+            "op": "eq",
+            "values": [
+              "password"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "secret": true,
+        "labelKey": "plugin.openstack-barbican.access.password.label",
+        "visibleWhen": [
+          {
+            "field": "authentication",
+            "op": "eq",
+            "values": [
+              "password"
+            ]
+          }
+        ],
+        "dependencies": [
+          "authentication"
+        ],
+        "requiredWhen": [
+          {
+            "field": "authentication",
+            "op": "eq",
+            "values": [
+              "password"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "userDomainName",
+        "valueType": "text",
+        "labelKey": "plugin.openstack-barbican.access.userDomainName.label",
+        "visibleWhen": [
+          {
+            "field": "authentication",
+            "op": "eq",
+            "values": [
+              "password"
+            ]
+          }
+        ],
+        "dependencies": [
+          "authentication"
+        ]
+      },
+      {
+        "name": "userDomainId",
+        "valueType": "text",
+        "labelKey": "plugin.openstack-barbican.access.userDomainId.label",
+        "visibleWhen": [
+          {
+            "field": "authentication",
+            "op": "eq",
+            "values": [
+              "password"
+            ]
+          }
+        ],
+        "dependencies": [
+          "authentication"
+        ]
+      },
+      {
+        "name": "projectName",
+        "valueType": "text",
+        "labelKey": "plugin.openstack-barbican.access.projectName.label",
+        "visibleWhen": [
+          {
+            "field": "authentication",
+            "op": "eq",
+            "values": [
+              "password"
+            ]
+          }
+        ],
+        "dependencies": [
+          "authentication"
+        ]
+      },
+      {
+        "name": "projectId",
+        "valueType": "text",
+        "labelKey": "plugin.openstack-barbican.access.projectId.label",
+        "visibleWhen": [
+          {
+            "field": "authentication",
+            "op": "eq",
+            "values": [
+              "password"
+            ]
+          }
+        ],
+        "dependencies": [
+          "authentication"
+        ]
+      },
+      {
+        "name": "projectDomainName",
+        "valueType": "text",
+        "labelKey": "plugin.openstack-barbican.access.projectDomainName.label",
+        "visibleWhen": [
+          {
+            "field": "authentication",
+            "op": "eq",
+            "values": [
+              "password"
+            ]
+          }
+        ],
+        "dependencies": [
+          "authentication"
+        ]
+      },
+      {
+        "name": "projectDomainId",
+        "valueType": "text",
+        "labelKey": "plugin.openstack-barbican.access.projectDomainId.label",
+        "visibleWhen": [
+          {
+            "field": "authentication",
+            "op": "eq",
+            "values": [
+              "password"
+            ]
+          }
+        ],
+        "dependencies": [
+          "authentication"
+        ]
+      },
+      {
+        "name": "region",
+        "valueType": "text",
+        "labelKey": "plugin.openstack-barbican.access.region.label"
+      },
+      {
+        "name": "endpointInterface",
+        "valueType": "select",
+        "default": "public",
+        "options": [
+          {
+            "value": "public",
+            "labelKey": "plugin.openstack-barbican.access.endpointInterface.public"
+          },
+          {
+            "value": "internal",
+            "labelKey": "plugin.openstack-barbican.access.endpointInterface.internal"
+          },
+          {
+            "value": "admin",
+            "labelKey": "plugin.openstack-barbican.access.endpointInterface.admin"
+          }
+        ],
+        "labelKey": "plugin.openstack-barbican.access.endpointInterface.label"
+      },
+      {
+        "name": "allowInsecureConnections",
+        "valueType": "switch",
+        "default": false,
+        "labelKey": "plugin.openstack-barbican.access.allowInsecureConnections.label"
+      }
+    ]
+  }
+}
